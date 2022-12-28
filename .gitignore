@@ -14,3 +14,5 @@ bin/Debug/net6.0/LeetCode.dll
 bin/Debug/net6.0/LeetCode.pdb
 obj/Debug/net6.0/LeetCode.dll
 obj/Debug/net6.0/LeetCode.pdb
+config.bat
+node_modules
